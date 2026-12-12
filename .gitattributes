@@ -1,0 +1,19 @@
+# Flutter template files verified against upstream, and generated plugin registrants.
+# Keep customized or unverified native files in language statistics.
+windows/runner/flutter_window.cpp linguist-generated=true
+windows/runner/flutter_window.h linguist-generated=true
+windows/runner/resource.h linguist-generated=true
+windows/runner/utils.h linguist-generated=true
+windows/runner/win32_window.cpp linguist-generated=true
+windows/runner/win32_window.h linguist-generated=true
+windows/runner/CMakeLists.txt linguist-generated=true
+windows/runner/runner.exe.manifest linguist-generated=true
+windows/flutter/generated_plugin_registrant.cc linguist-generated=true
+windows/flutter/generated_plugin_registrant.h linguist-generated=true
+windows/flutter/generated_plugins.cmake linguist-generated=true
+linux/runner/main.cc linguist-generated=true
+linux/runner/my_application.h linguist-generated=true
+linux/runner/CMakeLists.txt linguist-generated=true
+linux/flutter/generated_plugin_registrant.cc linguist-generated=true
+linux/flutter/generated_plugin_registrant.h linguist-generated=true
+linux/flutter/generated_plugins.cmake linguist-generated=true
