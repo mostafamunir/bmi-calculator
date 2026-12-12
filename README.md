@@ -53,3 +53,4 @@ The app helps users calculate their BMI based on height and weight, then shows t
 ```bash
 flutter pub get
 flutter run
+```
